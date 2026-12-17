@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>笆焦二区_笆焦二区最新资讯_笆焦二区区域动态</title>
+<meta name="description" content="笆焦二区官方品牌站，汇集笆焦二区区域规划、社区服务、生活配套与动态资讯，呈现真实、可信的区域风貌与生活体验。">
+<meta name="keywords" content="笆焦二区,笆焦二区资讯,笆焦二区生活">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-2:#12a39a;
+  --brand-dark:#083f3d;
+  --ink:#1b2a2e;
+  --ink-2:#43585d;
+  --line:#d6e3e2;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --accent:#e0643a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(9,60,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid var(--brand-2);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.25rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92%);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,248,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.06em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s,transform .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e2f2f0;color:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e9f6f4 0%,#f7fbfa 55%,#eef6f9 100%);
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.hero-kicker{
+  display:inline-block;background:#d5efec;color:var(--brand-dark);
+  border-radius:999px;padding:.25rem .9rem;font-size:.82rem;font-weight:700;letter-spacing:.05em;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.1rem);max-width:46rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.4rem;
+  font-weight:700;border:1.5px solid transparent;cursor:pointer;font-size:.98rem;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(15,111,108,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(15,111,108,.34);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#eef7f6;text-decoration:none;transform:translateY(-2px)}
+.hero-media{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.85rem 1.1rem;color:#fff;font-size:.86rem;
+  background:linear-gradient(to top,rgba(8,63,61,.82),rgba(8,63,61,0));
+}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .8rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.1rem,2.4vw,1.5rem);color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .tag{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.14em}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcdcd8}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card h3{margin:0}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.card .meta{font-size:.78rem;color:#6b8286;letter-spacing:.03em}
+.card-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.28rem .7rem;font-size:.78rem;cursor:pointer;transition:all .18s;
+}
+.chip-btn:hover,.chip-btn:focus-visible{border-color:var(--brand-2);color:var(--brand-dark)}
+.chip-btn.is-liked{background:#ffe9e2;border-color:#f0b49c;color:#b8461f;font-weight:700}
+.chip-btn.is-saved{background:#e3f4f2;border-color:#9ed3cd;color:var(--brand-dark);font-weight:700}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filters input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.filters input[type="search"]:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.tag-list{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag-list .chip-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Editor / articles */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#bcdcd8;transform:translateY(-3px)}
+.news-item h3{margin:0 0 .35rem}
+.news-item .meta{color:#6b8286;font-size:.82rem;margin-bottom:.5rem;display:flex;gap:.9rem;flex-wrap:wrap}
+.news-item p{color:var(--ink-2);font-size:.95rem;margin:0}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;margin-bottom:.7rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 8px 22px rgba(15,111,108,.10)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{color:var(--ink-2);margin:.7rem 0 0;font-size:.95rem}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:#d5efec;color:var(--brand-dark);font-size:.78rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.timeline li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;transition:transform .2s,box-shadow .2s}
+.timeline li:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.timeline .year{color:var(--accent);font-weight:800;font-size:1.1rem}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:.35rem 0 0}
+
+/* Comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-list{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.8rem}
+.comment-list li{border-left:3px solid #cfe8e5;padding:.2rem 0 .2rem .9rem}
+.comment-list .who{font-weight:700;color:var(--brand-dark);font-size:.9rem}
+.comment-list p{margin:.2rem 0 0;font-size:.93rem;color:var(--ink-2)}
+.comment-form{display:grid;gap:.6rem;grid-template-columns:1fr 1fr;margin-top:1rem}
+.comment-form textarea{grid-column:1/-1;min-height:84px;resize:vertical;font-family:inherit}
+.comment-form input,.comment-form textarea{
+  padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fbfdfd;color:var(--ink);
+}
+.comment-form input:focus,.comment-form textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.comment-form button{grid-column:1/-1;justify-self:start}
+
+/* Footer */
+.site-footer{background:linear-gradient(160deg,#0a4644,#083f3d);color:#cfe6e3;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#aecfcc}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#d9efec}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9dc2bf;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0a4644;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;z-index:200;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(15,111,108,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(8,40,38,.55);display:none;place-items:center;z-index:210;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.4rem 1.5rem;box-shadow:0 22px 50px rgba(0,0,0,.28)}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.55rem 1.2rem;
+  cursor:pointer;font-weight:700;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4%;display:none;box-shadow:0 12px 24px rgba(9,60,58,.10);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.6rem .9rem;border-radius:10px}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .comment-form{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .site-footer{padding-bottom:3.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="笆焦二区首页"><span class="dot" aria-hidden="true"></span>笆焦二区</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" aria-current="true">区域概览</a></li>
+        <li><a href="#highlights">生活亮点</a></li>
+        <li><a href="#services">社区服务</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#plan">发展规划</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-kicker">区域生活 · 综合服务</span>
+        <h1 id="hero-title">走进<span>笆焦二区</span>，看见日常里的从容与秩序</h1>
+        <p class="hero-lead">笆焦二区以清晰的路网、完整的社区配套与持续的公共投入，成为越来越多人愿意长久停留的居住片区。这里既有早晚高峰的烟火气，也有被精心照料的公共空间，生活节奏不急不缓，各项服务触手可及。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看笆焦二区资讯</a>
+          <a class="btn btn-ghost" href="#overview">了解区域概览</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12</strong><span>个社区网格</span></div>
+          <div class="stat"><strong>48</strong><span>处便民网点</span></div>
+          <div class="stat"><strong>9.6</strong><span>公里绿道</span></div>
+          <div class="stat"><strong>24h</strong><span>服务热线</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=70" alt="笆焦二区清晨的街区道路与两侧社区建筑，路灯照亮通行路径" width="1200" height="900" loading="eager">
+        <figcaption>笆焦二区主干道清晨实景，环卫与秩序维护同步到位。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" class="alt" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">OVERVIEW</span>
+        <h2 id="overview-title">笆焦二区区域概览：一块被认真经营的城区单元</h2>
+        <p>笆焦二区位于城市东部生活轴线上，交通、教育、医疗与商业设施在步行范围内形成闭环。片区以居住功能为底色，叠加公共服务与小微商业，日常所需不必远行。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="笆焦二区内部道路与行道树，居民沿街步行的场景" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="meta">路网与通行</span>
+            <h3>通达性良好的街区路网</h3>
+            <p>笆焦二区采用主次干道分级的布局，支路宽度适中，公交站点覆盖率较高。早晚高峰有专门的道口志愿引导，过街通道与慢行系统衔接顺畅。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=70" alt="笆焦二区内整齐排列的住宅楼与楼下公共活动空间" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="meta">居住环境</span>
+            <h3>重视安静与采光的住区肌理</h3>
+            <p>楼间距与绿化率的控制让笆焦二区保持相对舒适的居住尺度，楼道整洁、秩序清楚。多处楼前小广场被改造成居民可停留的公共节点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=800&q=70" alt="笆焦二区绿道旁的水景与休憩长椅，居民在旁散步" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="meta">公共空间</span>
+            <h3>贯穿片区的绿道与休憩带</h3>
+            <p>绿道串联多个小游园，沿线布置照明、座椅与饮水设施。笆焦二区居民傍晚常在此散步、遛宠或慢跑，公共空间的日常使用率较高。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights" aria-labelledby="highlights-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">LIFESTYLE</span>
+        <h2 id="highlights-title">笆焦二区生活亮点：从早到晚的便利与安心</h2>
+        <p>生活体验由无数细节构成。笆焦二区在菜场、早餐、托育、健身和夜间照明等方面都有对应安排，居民不必为琐事反复奔波。</p>
+      </div>
+      <div class="grid grid-2" id="highlightGrid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=70" alt="笆焦二区社区生鲜店内蔬菜水果陈列整齐的货架" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="meta">生鲜采买</span>
+            <h3>社区生鲜与便民市场</h3>
+            <p>笆焦二区内的生鲜门店与便民市场覆盖主要居住组团，早市与晚市时段供应充足。部分门店开通了线上下单、到店自提的服务，减少排队时间。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="36">♡ 点赞 <span>36</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button" data-title="社区生鲜与便民市场">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&w=900&q=70" alt="笆焦二区儿童活动场地上家长陪伴孩子玩耍" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="meta">亲子空间</span>
+            <h3>家门口的儿童活动场地</h3>
+            <p>笆焦二区在多个游园内设置了分年龄段的儿童活动区，地面采用缓冲铺装，器械定期巡检。周边设置看护座椅，方便家长在视线范围内照看。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="24">♡ 点赞 <span>24</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button" data-title="家门口的儿童活动场地">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=70" alt="笆焦二区社区健身点居民在户外器械上锻炼" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="meta">运动健身</span>
+            <h3>可及的健身与慢跑路线</h3>
+            <p>绿道沿线的夜间照明与路面修补让笆焦二区适合晚间慢跑。社区健身点配备基础器械，并有社会体育指导员在固定时段提供动作指导。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="41">♡ 点赞 <span>41</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button" data-title="可及的健身与慢跑路线">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=900&q=70" alt="笆焦二区夜间街道照明与沿街店铺灯光" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="meta">夜间秩序</span>
+            <h3>安静的夜归路径</h3>
+            <p>笆焦二区主次干道的照明实行分区管理，重点路口加装补光设施。夜间巡查与物业值班形成联动，居民晚归时的通行安全感有所提升。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="18">♡ 点赞 <span>18</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button" data-title="安静的夜归路径">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt" aria-labelledby="services-title">
+    <div class="container split">
+      <div>
+        <span class="tag" style="color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.14em">SERVICES</span>
+        <h2 id="services-title">笆焦二区社区服务：把麻烦事办在步行圈内</h2>
+        <p>社区服务是笆焦二区最被反复提及的部分。从政务代办到维修求助，从老年助餐到课后看护，服务清单不断被补充和更新，办理流程也在持续简化。</p>
+        <ul class="checklist">
+          <li><strong>一站式服务站：</strong>笆焦二区服务站集中受理证照代办、证明开具与政策咨询，材料清单提前公示。</li>
+          <li><strong>维修与报事：</strong>楼道灯、排水、井盖等问题可在线报事，处理进度可在站点查询。</li>
+          <li><strong>老年助餐：</strong>为行动不便的居民提供订餐与配送，菜单按周更新并公示。</li>
+          <li><strong>课后看护：</strong>依托社区活动室开展作业辅导与兴趣活动，寒暑假安排集中看护。</li>
+          <li><strong>便民工具箱：</strong>借用梯子、打气筒、雨具等物品，登记后即可使用，减少重复购买。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=70" alt="笆焦二区社区服务站内工作人员为居民办理业务的场景" width="1000" height="690" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">NEWS</span>
+        <h2 id="news-title">笆焦二区最新资讯与动态</h2>
+        <p>以下内容按主题分类整理，支持关键词搜索与标签筛选。选中标签后，列表会即时更新，方便快速定位关心的笆焦二区动态。</p>
+      </div>
+
+      <div class="filters" role="search" aria-label="资讯搜索与筛选">
+        <input type="search" id="newsSearch" placeholder="搜索笆焦二区资讯，如：绿道、托育、照明" aria-label="搜索资讯">
+        <div class="tag-list" id="tagList" role="group" aria-label="标签筛选">
+          <button class="chip-btn" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip-btn" type="button" data-tag="公共空间" aria-pressed="false">公共空间</button>
+          <button class="chip-btn" type="button" data-tag="民生服务" aria-pressed="false">民生服务</button>
+          <button class="chip-btn" type="button" data-tag="交通出行" aria-pressed="false">交通出行</button>
+          <button class="chip-btn" type="button" data-tag="文化教育" aria-pressed="false">文化教育</button>
+        </div>
+      </div>
+
+      <p id="filterResult" style="font-size:.88rem;color:#5d757a;margin-bottom:1rem" aria-live="polite">当前显示全部 6 条资讯。</p>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-tag="公共空间" data-keywords="绿道 照明 公园 游园 笆焦二区">
+          <h3>笆焦二区绿道照明分段升级完成，夜间慢行更清晰</h3>
+          <div class="meta"><span>2026-11-28</span><span>公共空间</span><span>阅读 1,286</span></div>
+          <p>本轮升级重点处理了照明盲区与亮度不均路段，在笆焦二区绿道沿线补充低位庭院灯，并对原有灯杆进行检修。施工采用分时段作业，基本未影响居民晚间通行。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="57">♡ 点赞 <span>57</span></button>
+            <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="chip-btn copy-btn" type="button" data-title="笆焦二区绿道照明分段升级完成">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="民生服务" data-keywords="托育 助餐 服务站 代办 笆焦二区">
+          <h3>笆焦二区服务站新增三项高频业务，材料一次讲清</h3>
+          <div class="meta"><span>2026-11-20</span><span>民生服务</span><span>阅读 964</span></div>
+          <p>围绕居民集中反映的办事需求，笆焦二区服务站将高频业务办理指南做成图文清单，并在窗口设置引导员，减少因材料不全而往返的次数。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="33">♡ 点赞 <span>33</span></button>
+            <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="chip-btn copy-btn" type="button" data-title="笆焦二区服务站新增三项高频业务">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="交通出行" data-keywords="公交 站点 停车 慢行 笆焦二区">
+          <h3>笆焦二区两处公交站点调整停靠位置，步行衔接更顺</h3>
+          <div class="meta"><span>2026-11-14</span><span>交通出行</span><span>阅读 1,105</span></div>
+          <p>调整后的站点更靠近过街通道与人行道，减少了居民绕行距离。笆焦二区同步更新了站牌信息与部分线路的时刻提示，早晚高峰的候车秩序有所改善。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="29">♡ 点赞 <span>29</span></button>
+            <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="chip-btn copy-btn" type="button" data-title="笆焦二区两处公交站点调整停靠位置">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="文化教育" data-keywords="图书馆 读书 活动 课后 笆焦二区">
+          <h3>笆焦二区社区图书角延长开放时段，增设亲子阅读区</h3>
+          <div class="meta"><span>2026-11-08</span><span>文化教育</span><span>阅读 823</span></div>
+          <p>社区图书角在工作日晚间延长开放，并将部分空间调整为亲子阅读区。笆焦二区志愿者团队每周组织一次绘本共读，参与家庭需提前线上预约。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="46">♡ 点赞 <span>46</span></button>
+            <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="chip-btn copy-btn" type="button" data-title="笆焦二区社区图书角延长开放时段">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="民生服务" data-keywords="维修 报事 排水 井盖 笆焦二区">
+          <h3>笆焦二区报事处置提速，常见问题承诺限时反馈</h3>
+          <div class="meta"><span>2026-10-30</span><span>民生服务</span><span>阅读 741</span></div>
+          <p>楼道照明、排水堵塞、井盖松动等常见问题纳入限时反馈范围，居民在提交报事后可查看处理节点。笆焦二区物业与站点保持信息互通，避免重复派单。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="22">♡ 点赞 <span>22</span></button>
+            <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="chip-btn copy-btn" type="button" data-title="笆焦二区报事处置提速">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="公共空间" data-keywords="口袋公园 座椅 绿化 休憩 笆焦二区">
+          <h3>笆焦二区口袋公园微更新，新增遮阴与休憩座椅</h3>
+          <div class="meta"><span>2026-10-21</span><span>公共空间</span><span>阅读 688</span></div>
+          <p>微更新保留了原有大树，补种耐阴地被，并在人流集中处增加座椅与垃圾投放点。笆焦二区居民反馈，更新后的口袋公园更适合白天短暂停留。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="38">♡ 点赞 <span>38</span></button>
+            <button class="chip-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="chip-btn copy-btn" type="button" data-title="笆焦二区口袋公园微更新">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plan" class="alt" aria-labelledby="plan-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">PLANNING</span>
+        <h2 id="plan-title">笆焦二区发展规划：逐年推进的稳步改造</h2>
+        <p>片区更新以“少扰动、可持续”为原则，优先处理居民反映集中的问题，逐步补齐服务短板。以下为近年已经完成或正在推进的重点事项。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="year">2024</span>
+          <h3>绿道贯通</h3>
+          <p>笆焦二区绿道完成断点打通，形成连续慢行环线，沿线增设座椅与指示牌。</p>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <h3>服务站升级</h3>
+          <p>服务站窗口整合，办事指南上墙上网，居民可提前查询材料清单与办理时限。</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <h3>照明与围栏改造</h3>
+          <p>重点路段补光与隐患围栏更换同步推进，夜间通行条件持续改善。</p>
+        </li>
+        <li>
+          <span class="year">2027</span>
+          <h3>适老与托育完善</h3>
+          <p>适老化坡道、扶手与便民设施进入细化阶段，托育与课后看护点位继续扩容。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="discuss-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">DISCUSSION</span>
+        <h2 id="discuss-title">居民声音：说说你眼中的笆焦二区</h2>
+        <p>来自笆焦二区居民的日常观察与建议，既有对现有服务的肯定，也有对细节的期待。欢迎继续补充你的看法。</p>
+      </div>
+      <div class="comment-box">
+        <ul class="comment-list" id="commentList">
+          <li>
+            <span class="who">陈女士 · 居住 6 年</span>
+            <p>笆焦二区的绿道是我每天晚饭后散步的地方，今年照明补齐以后，晚上走起来踏实了很多。</p>
+          </li>
+          <li>
+            <span class="who">周先生 · 通勤族</span>
+            <p>公交站调整后离小区门口更近，早上能多睡十分钟。希望高峰时段的班次还能再密一点。</p>
+          </li>
+          <li>
+            <span class="who">林同学 · 学生家长</span>
+            <p>图书角延长开放时间很实用，孩子放学后可以先在那里写作业，我们下班再去接也来得及。</p>
+          </li>
+        </ul>
+        <button class="chip-btn" type="button" id="toggleCommentBtn" aria-expanded="false">展开更多留言</button>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentName" placeholder="你的称呼" aria-label="你的称呼" required>
+          <input type="text" id="commentRole" placeholder="身份（如：居民、商户）" aria-label="身份">
+          <textarea id="commentText" placeholder="写下你在笆焦二区的见闻或建议" aria-label="留言内容" required></textarea>
+          <button class="btn btn-primary" type="submit">提交留言</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">笆焦二区常见问答</h2>
+        <p>汇总居民与访客最常提出的问题，涉及办事、出行、公共空间使用与服务时间等。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>笆焦二区服务站可以办理哪些事项？</summary>
+          <p>服务站受理证照代办、证明开具、政策咨询、维修报事与便民物品借用等事项。办理前建议先查看公开的材料清单，或致电服务热线确认。</p>
+        </details>
+        <details>
+          <summary>绿道是否可以骑行？</summary>
+          <p>笆焦二区绿道以步行为主，允许非机动车低速通行，但需避让行人。儿童骑行建议在家长陪同下进行，并佩戴防护装备。</p>
+        </details>
+        <details>
+          <summary>夜间通行有哪些保障？</summary>
+          <p>主次干道实行分区照明管理，重点路口设有补光。夜间巡查与物业值班保持联动，居民遇到问题可就近联系值班点。</p>
+        </details>
+        <details>
+          <summary>社区活动室如何预约使用？</summary>
+          <p>可通过服务站窗口或线上登记预约，需说明活动内容与参与人数。预约成功后按约定时段使用，结束后恢复场地原状。</p>
+        </details>
+        <details>
+          <summary>如何提交意见建议？</summary>
+          <p>居民可在服务站填写意见单，也可通过报事渠道提交。笆焦二区定期汇总意见，并对集中反映的问题安排回应。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>关于笆焦二区</h3>
+        <p>笆焦二区品牌官方网站，持续记录片区规划、社区服务与生活动态，为居民与访客提供清晰、可信的区域信息。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">区域概览</a></li>
+          <li><a href="#highlights">生活亮点</a></li>
+          <li><a href="#services">社区服务</a></li>
+          <li><a href="#news">最新资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>便民信息</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#plan">发展规划</a></li>
+          <li><a href="#discuss-title">居民声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>服务热线：全天候响应</li>
+          <li>服务站：笆焦二区中心站点</li>
+          <li>反馈渠道：意见单 / 在线报事</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 笆焦二区 · 品牌官方网站</span>
+      <span>本页面信息用于区域介绍与服务说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "笆焦二区",
+  "url": "https://bajiao-erqu.example.com/",
+  "description": "笆焦二区官方品牌站，汇集笆焦二区区域规划、社区服务、生活配套与动态资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "笆焦二区"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+      var links = mainNav.querySelectorAll('a');
+      links.forEach(function(a){ a.removeAttribute('aria-current'); });
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('.like-btn, .save-btn, .copy-btn');
+    if(!t) return;
+
+    if(t.classList.contains('like-btn')){
+      var span = t.querySelector('span');
+      var base = parseInt(t.getAttribute('data-count'), 10) || 0;
+      if(t.classList.contains('is-liked')){
+        t.classList.remove('is-liked');
+        span.textContent = base;
+        t.innerHTML = '♡ 点赞 <span>' + base + '</span>';
+        showToast('已取消点赞');
+      } else {
+        t.classList.add('is-liked');
+        var n = base + 1;
+        t.innerHTML = '♥ 已赞 <span>' + n + '</span>';
+        showToast('感谢你的点赞，+1');
+      }
+    }
+
+    if(t.classList.contains('save-btn')){
+      var saved = t.classList.toggle('is-saved');
+      t.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      t.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+
+    if(t.classList.contains('copy-btn')){
+      var title = t.getAttribute('data-title') || '笆焦二区';
+      var url = location.href.split('#')[0] + '#' + encodeURIComponent(title);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制：' + title);
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('链接已准备：' + url);
+      }
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var newsSearch = document.getElementById('newsSearch');
+  var tagList = document.getElementById('tagList');
+  var newsList = document.getElementById('newsList');
+  var filterResult = document.getElementById('filterResult');
+  var items = Array.prototype.slice.call(newsList.querySelectorAll('.news-item'));
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = newsSearch.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tag = item.getAttribute('data-tag');
+      var text = (item.textContent + ' ' + item.getAttribute('data-keywords')).toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterResult.textContent = '当前显示 ' + visible + ' 条资讯' +
+      (currentTag === '全部' ? '' : '（标签：' + currentTag + '）') +
+      (kw ? '（关键词：' + newsSearch.value.trim() + '）' : '') + '。';
+    if(visible === 0) filterResult.textContent = '没有找到匹配的笆焦二区资讯，请更换关键词或标签。';
+  }
+
+  newsSearch.addEventListener('input', applyFilter);
+  tagList.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-tag]');
+    if(!btn) return;
+    currentTag = btn.getAttribute('data-tag');
+    tagList.querySelectorAll('button').forEach(function(b){
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    applyFilter();
+  });
+
+  /* 评论展开与提交 */
+  var toggleCommentBtn = document.getElementById('toggleCommentBtn');
+  var commentList = document.getElementById('commentList');
+  var extraComments = [
+    { who: '吴阿姨 · 退休居民', text: '助餐的饭菜口味清淡，适合我们老年人。希望能多增加几样家常小炒。' },
+    { who: '何先生 · 商户', text: '店里早上进货时门口的装卸位比较紧张，希望区里能再协调出几个临时停靠点。' }
+  ];
+  var extraAdded = false;
+  toggleCommentBtn.addEventListener('click', function(){
+    if(!extraAdded){
+      extraComments.forEach(function(c){
+        var li = document.createElement('li');
+        var who = document.createElement('span');
+        who.className = 'who';
+        who.textContent = c.who;
+        var p = document.createElement('p');
+        p.textContent = c.text;
+        li.appendChild(who);
+        li.appendChild(p);
+        commentList.appendChild(li);
+      });
+      extraAdded = true;
+      toggleCommentBtn.textContent = '收起更多留言';
+      toggleCommentBtn.setAttribute('aria-expanded','true');
+    } else {
+      commentList.querySelectorAll('li').forEach(function(li, idx){
+        if(idx >= 3) li.remove();
+      });
+      extraAdded = false;
+      toggleCommentBtn.textContent = '展开更多留言';
+      toggleCommentBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var commentForm = document.getElementById('commentForm');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('commentName').value.trim();
+    var role = document.getElementById('commentRole').value.trim();
+    var text = document.getElementById('commentText').value.trim();
+    if(!name || !text){
+      openModal('信息未填写完整', '请填写称呼和留言内容后再提交，我们会认真查看每一条与笆焦二区有关的反馈。');
+      return;
+    }
+    var li = document.createElement('li');
+    var who = document.createElement('span');
+    who.className = 'who';
+    who.textContent = name + (role ? ' · ' + role : '');
+    var p = document.createElement('p');
+    p.textContent = text;
+    li.appendChild(who);
+    li.appendChild(p);
+    commentList.insertBefore(li, commentList.firstChild);
+    commentForm.reset();
+    showToast('留言已提交，感谢你的反馈');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮随滚动更新 */
+  var sections = ['overview','highlights','services','news','plan','faq'];
+  var navLinks = mainNav.querySelectorAll('a');
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + en.target.id) a.setAttribute('aria-current','true');
+            else a.removeAttribute('aria-current');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) observer.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
